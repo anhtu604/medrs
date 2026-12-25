@@ -24,6 +24,8 @@ Phân giải định danh trường tại thời điểm chạy thay vì dùng s
 
 ## Kiểm chứng trung thực
 
+Trước hết xác minh tài liệu có thật và DOI/PMID đúng bài bằng `scripts/reference_check.py` theo [references/reference-identity-check.md](references/reference-identity-check.md). Mặc định chạy ngoại tuyến; chỉ tra mạng khi tác giả đồng ý.
+
 Kiểm tra thu hồi và đính chính trước tiên; một bài đã thu hồi được báo ngay trước mọi phán định khác. Sau đó đối chiếu từng mệnh đề với nguồn được trích và phán định theo bốn mức trong hợp đồng: trung thực, nói quá, quy sai nguồn, hoặc không có trong nguồn.
 
 Mọi con số cụ thể phải xuất hiện trong chính bài được trích. Số liệu chỉ được thuật lại từ một bài khác là quy sai nguồn, kể cả khi con số đúng.

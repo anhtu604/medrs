@@ -4,6 +4,8 @@
 
 ## Thứ tự bắt buộc
 
+Bước 0: xác minh tài liệu có thật và định danh đúng theo [reference-identity-check.md](reference-identity-check.md).
+
 1. Đối chiếu danh sách thu hồi và đính chính cho mọi tài liệu được trích. Bài đã thu hồi được báo ngay, trước mọi phán định khác, kèm trạng thái và ngày thu hồi lấy từ nguồn.
 2. Định vị từng tài liệu trong thư viện theo tác giả và năm. Không tìm thấy thì phán định là `KHÔNG_KIỂM_CHỨNG_ĐƯỢC`, không phải `KHÔNG_CÓ_TRONG_NGUỒN`.
 3. Đọc tóm tắt trước; mâu thuẫn lộ rõ ở tóm tắt thì ghi nhận ngay.
