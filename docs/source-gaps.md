@@ -1,6 +1,20 @@
 # Source gaps and acceptance boundaries
 
 Checkpoint 2026-10-11, comprehensive-upgrade branch, not full release acceptance.
+Items marked (3.3) were added on 2026-12-25.
+
+- (3.3) Helsinki 2024 and ICH E6(R3): last verified 2026-08-31, now STALE.
+  Official hosts were unreachable at the recheck; reopen them to renew.
+- (3.3) INSPECT-SR: only the 2025 preprint was read. The BMJ 2026 version
+  and its correction were not; differences are unknown.
+- (3.3) Circular 49/2026/TT-BGDDT (AI in higher education): secondary
+  reports only. No article is quoted; obtain the official text.
+- (3.3) TRIPOD-LLM and CHART: not encoded. The retrieved TRIPOD-LLM table
+  shows 49 rows against 50 stated subitems; CHART was read as abstract only.
+- (3.3) reference_check.py --online was tested with simulated registry
+  replies; no live Crossref, doi.org or NCBI call has been made.
+- (3.3) consistency_check.py was tried on 26 open-access papers, not on
+  Vietnamese theses; its miss rate is unknown.
 
 - HMU master's source is checksum-registered, but local/packaged source
   availability must be tested. A registered checksum alone cannot certify

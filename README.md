@@ -1,4 +1,4 @@
-# MedRS 3.2
+# MedRS 3.3
 
 Comprehensive-upgrade branch: implementation and acceptance are in progress.
 This checkout is not a newly accepted release. See [source/capability gaps](docs/source-gaps.md).
@@ -9,7 +9,7 @@ All 29 skills are indexed in `skills/index.json`. Old MedRS versions must remain
 
 Start with `skills/medrs/SKILL.md`. Non-Claude agents can enumerate the present skills from the generated `skills/index.json`.
 
-The single user-facing entrypoint is `/medrs` on Claude-compatible hosts and `$medrs` in Codex. The other 27 skills are internal handoff targets. Compound requests retain every task, not just the last one. Confirmed decisions are reused; meaningful unresolved conflicts are asked once. [Upgrade details](docs/medrs-3.1-upgrade.md).
+The single user-facing entrypoint is `/medrs` on Claude-compatible hosts and `$medrs` in Codex. The other 28 skills are internal handoff targets. Compound requests retain every task, not just the last one. Confirmed decisions are reused; meaningful unresolved conflicts are asked once. [Upgrade details](docs/medrs-3.1-upgrade.md).
 
 Acceptance checks the actual final artifact, not just a script's settings. Content, plain prose, scope and Word presentation evidence must match the saved file's hash. Missing field-refresh or visual capability means unverified, never a simulated pass. Statistical checks match variable, indicator, denominator, group, time pair, test and adjustment—not p-values alone. Basic profiles do not replace an institution's official submission rules.
 
@@ -29,7 +29,22 @@ Official acceptance additionally requires the actual applicable original;
 metadata alone is insufficient. CKII/BSNT presentation originals remain
 blocked. OOXML checks do not certify visual pagination.
 
+## Check numbers and references
+
+```text
+python skills/phan-tich-so-lieu/scripts/consistency_check.py document ban-thao.docx
+python skills/quan-ly-trich-dan/scripts/reference_check.py ban-thao.docx
+```
+
+The first recomputes what the printed numbers allow (n/%, confidence intervals, p). The second lists DOIs and PMIDs; add `--online` to look them up in Crossref, doi.org and PubMed. Both report contradictions, not proof that the data or citations are right.
+
 ## Install
+
+In Claude Code:
+
+```text
+/plugin install medrs --marketplace anhtu604/medrs
+```
 
 From a local clone on Windows:
 

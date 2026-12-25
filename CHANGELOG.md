@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.3.0 — Checks that compute instead of asking the model to look
+
+- `consistency_check.py` (`phan-tich-so-lieu`) recomputes what a manuscript's printed numbers allow: n (%) against denominators, estimates against intervals, p against z/t/chi-square/F and against the interval, and GRIM. It reads .docx, Markdown and text, in Vietnamese or English notation, offline.
+- `reference_check.py` (`quan-ly-trich-dan`) checks that each DOI/PMID exists, belongs to the cited work and carries no retraction notice. It sends nothing unless `--online` is given; "not found" is never reported as "fabricated". The online path is tested against simulated replies only.
+- Round 1 of `tu-phan-bien` runs both. Findings that another reading could explain are questions, not errors.
+- Added GAMER (AI-use reporting, 9 items) with a Vietnamese/English disclosure template, and an INSPECT-SR map (21 checks from the preprint; the official version is required at use).
+- Marked Helsinki 2024 and ICH E6(R3) `STALE`: their 90-day check expired and the official pages could not be reached. Packaging, which had been blocked by this, works again.
+- Added CI on Ubuntu and Windows, with source freshness as a separate job.
+- Corrected contradictory skill counts in the READMEs.
+
 ## 3.2.0 — Topic understanding before writing
 
 - Added `tim-hieu-de-tai`: on a first-time project MedRS starts a conversation that builds the author's background knowledge, research question, planned methods and expected results, checks understanding by asking back, and ends only on the author's own confirmation.
