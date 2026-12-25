@@ -49,6 +49,7 @@ def test_reporting_guideline_manifests_are_current_and_fully_covered():
         "coverage/prisma-p-2015.yaml": 26,
         "coverage/cheers-2022.yaml": 28,
         "coverage/arrive-2-0.yaml": 21,
+        "coverage/gamer-2025.yaml": 9,
     }
     for relative, count in expected_counts.items():
         manifest = load_coverage_manifest(ROOT / relative)
@@ -59,10 +60,20 @@ def test_reporting_guideline_manifests_are_current_and_fully_covered():
 
 
 def test_restrictively_licensed_guidelines_state_that_no_wording_is_reproduced():
-    for relative in ("coverage/coreq-2007.yaml", "coverage/care-2013.yaml"):
+    for relative in ("coverage/coreq-2007.yaml", "coverage/care-2013.yaml", "coverage/gamer-2025.yaml",
+                     "coverage/inspect-sr-2025-preprint.yaml"):
         licence = load_coverage_manifest(ROOT / relative)["license"]
         assert "no official wording" in licence, relative
         assert "independently written" in licence, relative
+
+
+def test_inspect_sr_map_is_marked_as_a_preprint_that_needs_the_official_tool():
+    manifest = load_coverage_manifest(ROOT / "coverage/inspect-sr-2025-preprint.yaml")
+    assert validate_coverage_manifest(manifest) == []
+    assert len(manifest["expected_ids"]) == 21
+    assert [sum(i.split(".")[0] == d for i in manifest["expected_ids"]) for d in "1234"] == [3, 5, 2, 11]
+    assert manifest["status"] == "SOURCE_MAPPED" and manifest["official_tool_required_at_use"] is True
+    assert "Preprint" in manifest["version"] and "e101727" in manifest["final_publication"]
 
 
 def test_superseded_reporting_guidelines_are_not_shipped():

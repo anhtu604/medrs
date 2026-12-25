@@ -1,5 +1,5 @@
 register_version: 1
-as_of: '2026-10-11'
+as_of: '2026-12-25'
 sources:
   - id: vn-tt43-2024-byt
     title: Thông tư 43/2024/TT-BYT
@@ -30,7 +30,9 @@ sources:
     source_cutoff: '2024-10-19'
     last_verified: '2026-08-31'
     expires_after_days: 90
-    verification_status: CURRENT
+    verification_status: STALE
+    stale_action: BLOCK_CURRENT_RULES
+    retrieval_note: Verified 2026-08-31 only; the 90-day window passed. Recheck attempted 2026-12-25 from a restricted network, official host unreachable. Reopen the official page before stating that this version is current.
     coverage:
       scope: All numbered paragraphs; operational summary only, no reproduction
       expected_count: 37
@@ -47,7 +49,9 @@ sources:
     source_cutoff: '2025-10-24'
     last_verified: '2026-08-31'
     expires_after_days: 90
-    verification_status: CURRENT
+    verification_status: STALE
+    stale_action: BLOCK_CURRENT_RULES
+    retrieval_note: Verified 2026-08-31 only; the 90-day window passed. Recheck attempted 2026-12-25 from a restricted network, official host unreachable. Reopen the official page before stating that this version is current.
     coverage:
       scope: Routing subset only; not a complete E6(R3) compliance instrument
       expected_count: 18

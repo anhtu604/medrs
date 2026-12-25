@@ -2,7 +2,7 @@
 name: quan-ly-trich-dan
 description: "Quản lý trích dẫn Zotero trong Word: giữ nguyên trường trích dẫn khi sửa, gắn trích dẫn sống từ thư viện của tác giả và kiểm độ trung thực. Manages live Zotero citations."
 metadata:
-  version: 3.2.0
+  version: 3.3.0
   role: leaf
   locale: [vi, en]
   document_types: [thesis, dissertation, journal-article, review, evidence-synthesis]
@@ -23,6 +23,8 @@ Thư viện là tài sản của tác giả. Mọi truy cập là chỉ-đọc: 
 Phân giải định danh trường tại thời điểm chạy thay vì dùng số cố định, loại trừ mục đã xóa, và ghi lại thời điểm đọc. Bản ghi thiếu DOI/PMID giữ trạng thái `UNRESOLVED` cho tới khi tác giả xác nhận.
 
 ## Kiểm chứng trung thực
+
+Trước hết xác minh tài liệu có thật và DOI/PMID đúng bài bằng `scripts/reference_check.py` theo [references/reference-identity-check.md](references/reference-identity-check.md). Mặc định chạy ngoại tuyến; chỉ tra mạng khi tác giả đồng ý.
 
 Kiểm tra thu hồi và đính chính trước tiên; một bài đã thu hồi được báo ngay trước mọi phán định khác. Sau đó đối chiếu từng mệnh đề với nguồn được trích và phán định theo bốn mức trong hợp đồng: trung thực, nói quá, quy sai nguồn, hoặc không có trong nguồn.
 

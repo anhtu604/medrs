@@ -152,10 +152,10 @@ def test_action_owner_beats_incidental_section_or_checklist_mentions(text, expec
 
 def test_quarantined_source_can_ship_but_runtime_keeps_stale_warning():
     register = load_source_register(ROOT / "skills/dao-duc-va-quan-tri-du-lieu/references/source-register.yaml")
-    report = validate_sources(register, date(2026, 10, 11))
+    report = validate_sources(register, date(2026, 12, 25))
     assert report.has("SOURCE_STALE")
     assert "SOURCE_STALE: vn-tt43-2024-byt" in report.banners
-    assert validate_source_registers(ROOT, date(2026, 10, 11)) == []
+    assert validate_source_registers(ROOT, date(2026, 12, 25)) == []
 
 
 @pytest.mark.parametrize("document_label,expected", [("đề tài CK2", "project-ck2"),

@@ -1,9 +1,9 @@
 # MedRS — sử dụng trong Claude Cowork
 
-Một plugin, 28 skill liên kết nội bộ. Bắt đầu bằng /medrs và mô tả việc
+Một plugin, 29 skill liên kết nội bộ. Bắt đầu bằng /medrs và mô tả việc
 cần làm, kèm thư mục dự án hoặc bản thảo mới nhất. Leader lập kế hoạch,
 tái dùng quyết định đã xác nhận và kiểm nội dung cùng hình thức trước giao.
-Các skill chuyên môn được gọi nội bộ, không cần nhớ 28 lệnh.
+Các skill chuyên môn được gọi nội bộ, không cần nhớ từng lệnh.
 
 Ví dụ: /medrs tiếp nhận luận văn đang dở, đọc bản mới nhất, lập README và
 hồ sơ nghiên cứu nháp; sửa phương pháp và bố cục theo nguồn tôi cung cấp.
@@ -28,6 +28,12 @@ và kiểm thực tế ở bề mặt đang chạy. R/Stata chỉ thực thi khi
 Giữ trường Zotero, chú thích và chỉnh sửa của tác giả; không coi text trích
 dẫn hiển thị là liên kết Zotero hợp lệ. CK2/đề tài cơ sở mặc định cơ bản,
 bám câu hỏi nghiên cứu, không tự thêm phân tích nâng cao hoặc nội dung màu mè.
+
+## Kiểm số liệu và tài liệu tham khảo
+
+Nói "soát số liệu trong bản thảo" hoặc "tài liệu tham khảo có thật không".
+MedRS tính lại các số đã in và kiểm DOI/PMID. Việc tra DOI/PMID cần mạng và
+sự đồng ý của tác giả; không tra được thì ghi là chưa kiểm.
 
 ## Giới hạn phải nhìn thấy
 

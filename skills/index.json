@@ -83,6 +83,7 @@
         "skills/danh-gia-chat-luong-bang-chung/references/cerqual-confidence.md",
         "skills/danh-gia-chat-luong-bang-chung/references/exposure-and-review-tools.md",
         "skills/danh-gia-chat-luong-bang-chung/references/grade-certainty.md",
+        "skills/danh-gia-chat-luong-bang-chung/references/inspect-sr-use-contract.md",
         "skills/danh-gia-chat-luong-bang-chung/references/jbi-use-contract.md",
         "skills/danh-gia-chat-luong-bang-chung/references/observational-current-tools.md",
         "skills/danh-gia-chat-luong-bang-chung/references/rob2-use-contract.md"
@@ -326,6 +327,7 @@
       "reference_files": [
         "skills/phan-tich-so-lieu/references/analysis-deviation-contract.md",
         "skills/phan-tich-so-lieu/references/basic-statistics-contract.md",
+        "skills/phan-tich-so-lieu/references/printed-number-check.md",
         "skills/phan-tich-so-lieu/references/result-identity-contract.md",
         "skills/phan-tich-so-lieu/references/time-to-event-contract.md"
       ]
@@ -368,6 +370,7 @@
       "reference_files": [
         "skills/quan-ly-trich-dan/references/citation-faithfulness.md",
         "skills/quan-ly-trich-dan/references/library-access-contract.md",
+        "skills/quan-ly-trich-dan/references/reference-identity-check.md",
         "skills/quan-ly-trich-dan/references/zotero-field-contract.md"
       ]
     },
@@ -490,6 +493,7 @@
       ],
       "skill_path": "skills/viet-ban-thao-y-hoc/SKILL.md",
       "reference_files": [
+        "skills/viet-ban-thao-y-hoc/references/ai-use-declaration.md",
         "skills/viet-ban-thao-y-hoc/references/assembly-workflow.md",
         "skills/viet-ban-thao-y-hoc/references/journal-selection.md",
         "skills/viet-ban-thao-y-hoc/references/thesis-to-article.md"

@@ -78,6 +78,17 @@ def route_request(request, legacy_map, active_skills):
                                "AVAILABLE" if "tim-hieu-de-tai" in active_skills else "NOT_IN_ACTIVE_SLICE")
 
     early_routes = (
+        (("khai báo sử dụng ai", "khai báo dùng ai", "khai báo việc dùng ai", "tuyên bố sử dụng ai",
+          "ai use statement", "ai disclosure", "declare ai use"),
+         "viet-ban-thao-y-hoc", "declare-ai-use"),
+        (("tài liệu tham khảo có thật", "trích dẫn có thật", "trích dẫn ma", "trích dẫn bịa", "kiểm doi", "kiểm tra doi",
+          "bài bị rút", "bài đã rút", "references exist", "fake references", "retracted references"),
+         "quan-ly-trich-dan", "verify-identity"),
+        (("inspect-sr", "inspect sr", "thử nghiệm có đáng tin", "trial trustworthiness"),
+         "danh-gia-chat-luong-bang-chung", "inspect-sr"),
+        (("kiểm số liệu trong bài", "kiểm số liệu trong bảng", "kiểm số liệu trong bản thảo", "soát số liệu",
+          "kiểm số đã in", "tỷ lệ có khớp mẫu số", "check the numbers", "statcheck"),
+         "phan-tich-so-lieu", "check-printed-numbers"),
         (("diễn giải output", "diễn giải kết quả", "interpret results", "interpret output"),
          "phan-tich-so-lieu", "interpret-supplied-output"),
         (("nghiệm thu", "lên kế hoạch", "lập kế hoạch toàn bộ", "hướng dẫn từng bước",
@@ -185,6 +196,8 @@ def route_request(request, legacy_map, active_skills):
         "prisma-p",
         "reporting guideline",
         "reporting checklist",
+        "gamer checklist",
+        "chuẩn gamer",
     )
     if any(phrase in text for phrase in guideline_phrases):
         skill = "kiem-chuan-bao-cao"

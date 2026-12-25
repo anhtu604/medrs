@@ -1,0 +1,20 @@
+instrument: GAMER checklist for reporting generative AI use in medical research
+version: 2025 statement, BMJ Evidence-Based Medicine, doi 10.1136/bmjebm-2025-113825
+source_url: https://doi.org/10.1136/bmjebm-2025-113825
+license: Reuse terms not confirmed at retrieval; identifiers and short topics only, with independently written operational prompts and no official wording reproduced
+last_verified: '2026-12-25'
+expires_after_days: 365
+caller: skills/kiem-chuan-bao-cao/SKILL.md
+coverage_scope: Generative AI used as a research or writing tool; the statement excludes tools used only for language translation. Adds to the design guideline and never replaces it.
+expected_ids: ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+implemented_ids: ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+items:
+  - {id: '1', topic: 'Declaration of use', operational_prompt: 'Establish whether the manuscript states plainly if generative AI was used in the work. If the answer is no, the remaining items do not apply.', source_locator: 'bmjebm-2025-113825/checklist/item-1'}
+  - {id: '2', topic: 'Tool identity', operational_prompt: 'Check that each tool is named with its version or release and the dates of use.', source_locator: 'bmjebm-2025-113825/checklist/item-2'}
+  - {id: '3', topic: 'Prompting', operational_prompt: 'Check that the way prompts were written and refined is described and that unedited responses are available.', source_locator: 'bmjebm-2025-113825/checklist/item-3'}
+  - {id: '4', topic: 'New or adapted models', operational_prompt: 'If a model was newly built or fine-tuned, check that the base model is identified; otherwise mark not applicable with that reason.', source_locator: 'bmjebm-2025-113825/checklist/item-4'}
+  - {id: '5', topic: 'Role in the study', operational_prompt: 'Check that the part played by the tool is described for every phase where it was used, not only for writing.', source_locator: 'bmjebm-2025-113825/checklist/item-5'}
+  - {id: '6', topic: 'Affected text', operational_prompt: 'Check that the sections or paragraphs produced or changed with the tool can be located.', source_locator: 'bmjebm-2025-113825/checklist/item-6'}
+  - {id: '7', topic: 'Human verification', operational_prompt: 'Check how generated content was verified and changed, and by whom.', source_locator: 'bmjebm-2025-113825/checklist/item-7'}
+  - {id: '8', topic: 'Data privacy', operational_prompt: 'Check what information was given to the tool and how confidential data were protected.', source_locator: 'bmjebm-2025-113825/checklist/item-8'}
+  - {id: '9', topic: 'Influence on findings', operational_prompt: 'Check that the authors discuss how use of the tool may have affected results and conclusions.', source_locator: 'bmjebm-2025-113825/checklist/item-9'}
