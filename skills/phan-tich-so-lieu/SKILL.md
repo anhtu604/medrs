@@ -30,6 +30,8 @@ Before selecting/interpreting basic tests or thresholds read [references/basic-s
 
 Read [result identity contract](references/result-identity-contract.md) before interpreting or reconciling numeric claims. Match the complete result key, not only the displayed p-value.
 
+To check numbers already printed in a manuscript or paper (n/%, CI, p, impossible means), run `scripts/consistency_check.py` and read results with [references/printed-number-check.md](references/printed-number-check.md). It finds contradictions; it never verifies the data.
+
 Interpret each estimate by its clinical meaning first: the size and direction of the effect, its confidence interval, and whether it crosses a minimal clinically important difference when the author supplies one. P-values support that reading; they do not lead it. State what each estimate shows at the strength the design supports.
 
 ## Output
