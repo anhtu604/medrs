@@ -379,3 +379,29 @@ def test_discussing_limitations_is_not_a_topic_conversation():
     decision = route_request(RoutingRequest(text="Help me discuss my study limitations in the Discussion"),
                              {}, active_skills=DISCOVERY_SKILLS)
     assert decision.canonical != "tim-hieu-de-tai"
+
+
+@pytest.mark.parametrize("prompt, skill, mode", [
+    ("Soát số liệu trong các bảng giúp tôi", "phan-tich-so-lieu", "check-printed-numbers"),
+    ("Kiểm số liệu trong bản thảo xem có mâu thuẫn không", "phan-tich-so-lieu", "check-printed-numbers"),
+    ("Tài liệu tham khảo có thật không, kiểm DOI giúp tôi", "quan-ly-trich-dan", "verify-identity"),
+    ("Do these references exist?", "quan-ly-trich-dan", "verify-identity"),
+    ("Viết giúp phần khai báo sử dụng AI", "viet-ban-thao-y-hoc", "declare-ai-use"),
+    ("Đánh giá các RCT bằng INSPECT-SR", "danh-gia-chat-luong-bang-chung", "inspect-sr"),
+    ("Đối chiếu theo GAMER checklist", "kiem-chuan-bao-cao", "guideline-compliance"),
+])
+def test_integrity_checks_route_to_their_owner(prompt, skill, mode):
+    active = {"phan-tich-so-lieu", "quan-ly-trich-dan", "viet-ban-thao-y-hoc", "danh-gia-chat-luong-bang-chung", "kiem-chuan-bao-cao"}
+    decision = route_request(RoutingRequest(text=prompt), {}, active_skills=active)
+    assert (decision.canonical, decision.mode) == (skill, mode)
+
+
+@pytest.mark.parametrize("prompt, skill", [
+    ("Phân tích số liệu bằng hồi quy logistic", "phan-tich-so-lieu"),
+    ("Kiểm tra trích dẫn có trung thực với nguồn không", "quan-ly-trich-dan"),
+    ("Khai báo ai là tác giả liên hệ", "medrs"),
+])
+def test_integrity_phrases_do_not_capture_neighbours(prompt, skill):
+    active = {"phan-tich-so-lieu", "quan-ly-trich-dan", "viet-ban-thao-y-hoc"}
+    decision = route_request(RoutingRequest(text=prompt), {}, active_skills=active)
+    assert decision.canonical == skill and decision.mode not in {"check-printed-numbers", "verify-identity", "declare-ai-use"}
